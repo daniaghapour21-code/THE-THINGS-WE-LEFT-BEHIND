@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17130f" />
+  <meta name="description" content="The Things We Left Behind — Dani & Niha" />
+  <title>The Things We Left Behind — Dani & Niha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Vazirmatn:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <main id="app" class="app-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="The Things We Left Behind">TTWLB<span> / D & N</span></a>
+      <div class="topbar-right">
+        <span id="chapter-indicator" class="chapter-indicator">PROLOGUE</span>
+        <button id="sound-toggle" class="sound-toggle" type="button" aria-pressed="false">
+          <span class="sound-dot"></span><span id="sound-label">صدا خاموش</span>
+        </button>
+      </div>
+    </header>
+
+    <section id="scene" class="scene scene-room" aria-live="polite">
+      <div class="scene-backdrop"></div>
+      <div class="room-light"></div>
+      <div class="scene-content">
+        <p id="eyebrow" class="eyebrow">A STORY IN SIX CHAPTERS</p>
+        <h1 id="scene-title" class="scene-title">THE ROOM</h1>
+        <div id="scene-copy" class="scene-copy"></div>
+        <div id="scene-action" class="scene-action"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>AN INTERACTIVE CINEMATIC STORY</span>
+      <span id="progress-label">00 / 16 SCENES</span>
+    </footer>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
